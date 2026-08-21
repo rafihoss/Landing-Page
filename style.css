@@ -172,6 +172,18 @@ header {
   margin-bottom: 1rem;
 }
 
+.project-status {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background-color: #fff3cd;
+  color: #856404;
+  font-size: 0.7rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
 .project-box p {
   color: #1e1e24;
   font-size: 1rem;
