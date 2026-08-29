@@ -271,29 +271,6 @@ header {
   opacity: 1;
 }
 
-/* resume section */
-
-.resume-section {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: 20px;
-}
-
-.resume-section h2 {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
-}
-
-.resume {
-  width: 900px;
-  height: 1150px;
-  border: none; /* Remove the border if you don't want a border around the iframe */
-}
-
-
-
 /* About section */
 .about {
   display: none;
@@ -339,7 +316,7 @@ header {
 /* contact section */ 
 .contact {
   padding: 4rem 2rem;
-  background-color: #f0e5cc;
+  background-color: #fff8e7;
   color: #1e1e24;
 }
 
@@ -445,10 +422,6 @@ header {
     background-color: black;
   }
 
-  .navmenu li:nth-child(3) {
-    display: none;
-  }
-
   .navmenu.show {
     display: flex;
   }
@@ -518,12 +491,6 @@ header {
   .btn {
     display: inline-block;
     margin: 0.5rem;
-  }
-
-  /* resume section */
-
-  .resume-section {
-    display: none;
   }
 
   /*about section */
